@@ -1,0 +1,32 @@
+{
+  "name": "usercore",
+  "version": "1.0.0",
+  "description": "user management api using session auth",
+  "homepage": "https://github.com/Nanimz/usercore#readme",
+  "bugs": {
+    "url": "https://github.com/Nanimz/usercore/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nanimz/usercore.git"
+  },
+  "license": "ISC",
+  "author": "Moch. Minanur Rahman",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
